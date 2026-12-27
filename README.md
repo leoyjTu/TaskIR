@@ -209,3 +209,10 @@ If this code contributes to your research, please cite our work:
 ## 🔆 Contact
 
 If you have any questions, please feel free to contact me at [yanjietu@mail.nwpu.edu.cn](mailto:yanjietu@mail.nwpu.edu.cn).
+
+<details>
+<summary>Statistics</summary>
+
+![visitors](https://visitor-badge.laobi.icu/badge?page_id=leoyjTu/TaskIR)
+
+</details>
