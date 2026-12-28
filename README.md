@@ -11,22 +11,24 @@
 </p>
 
 <p align="center">
-  <sup>1</sup>Northwestern Polytechnical University&nbsp;&nbsp;
-  <sup>2</sup>Shenzhen Research Institute of Northwestern Polytechnical University&nbsp;&nbsp;
+  <sup>1</sup>Northwestern Polytechnical University&emsp;
+  <sup>2</sup>Shenzhen Research Institute of Northwestern Polytechnical University&emsp;
   <sup>3</sup>Xi’an University of Architecture and Technology<br>
   <sup>*</sup>Corresponding Author
 </p>
 
-
 <p align="center">
-  <a href='https://arxiv.org/pdf/2609.31170'><img src='https://img.shields.io/badge/Paper-arXiv-red'></a>
+  <a href="https://arxiv.org/abs/2609.31170"><img src="https://img.shields.io/badge/arXiv-2609.31170-B31B1B?style=flat"></a>
+  <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3.10-3776AB?style=flat&logo=python&logoColor=white"></a>
+  <a href="https://pytorch.org/"><img src="https://img.shields.io/badge/PyTorch-2.4.0-EE4C2C?style=flat&logo=pytorch&logoColor=white"></a>
+  <a href="https://github.com/leoyjTu/TaskIR/stargazers"><img src="https://img.shields.io/github/stars/leoyjTu/TaskIR?style=flat&logo=github&color=4169E1"></a>
 </p>
 
 ---
 
 ## 🔥 Update Log
 
-* 📢 Code released.
+* 📢 **[2026-09-29]** Code released.
 
 ## 📖 Method Overview
 
